@@ -1,0 +1,1180 @@
+[
+  {
+    "slug": "mechanical-cad",
+    "legacy_key": "mechanical",
+    "name": "Mechanical CAD",
+    "card_description": "Master AutoCAD Mechanical (2D & 3D), SOLIDWORKS 3D Part Design, and Revit MEP workflows with hands-on drafting.",
+    "card_image": "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=700&q=80",
+    "card_badge": "3 Courses",
+    "card_badge_icon": "",
+    "card_button_text": "View All Mechanical Courses",
+    "menu_label": "Mechanical CAD",
+    "menu_icon": "fa-gear",
+    "home_label": "Mechanical",
+    "home_description": "AutoCAD Mechanical, SOLIDWORKS, Revit MEP with parametric part modeling and assembly detailing.",
+    "home_image": "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=600&q=80",
+    "show_on_home": 1,
+    "page_title": "Mechanical CAD & Design",
+    "page_subtitle": "AutoCAD Mechanical, SOLIDWORKS & Revit MEP Programs",
+    "sort_order": 1,
+    "courses": [
+      {
+        "slug": "autocad-mechanical",
+        "legacy_slug": "autocad-mechanical",
+        "card_title": "AutoCAD Mechanical (2D & 3D Modeling)",
+        "title": "AutoCAD Mechanical (2D Drafting & 3D Modeling)",
+        "duration": "60 Hours",
+        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Industry-standard 2D production drafting and 3D isometric solid modeling, GD&T precision manufacturing tolerances, mechanical hardware libraries, and automated BOM.",
+        "key_topics": [
+          "2D Production Drafting",
+          "3D Solid & Surface Modeling",
+          "GD&T Standards",
+          "Automated BOM & Assemblies"
+        ],
+        "short_description": "Complete 2D manufacturing blueprint drafting, 3D solid part modeling, GD&T standards & automated BOM generation.",
+        "full_description": "AutoCAD Mechanical is the comprehensive design powerhouse for mechanical engineers and draftsmen. This 60-hour intensive course delivers dual expertise: precision 2D drafting for fabrication shop-floor blueprints and 3D isometric solid modeling for machine components, shafts, gears, standard hardware assemblies, ASME/ISO GD&T standards, and dynamic Bill of Materials (BOM) extraction.",
+        "modules": [
+          {
+            "name": "Module 1: Precision 2D Geometry & Engineering Drafting",
+            "description": "Mechanical workspaces, coordinate tracking, orthographic projections (Front, Top, Side views), geometric constraints, and multi-layer drafting standards."
+          },
+          {
+            "name": "Module 2: 3D Solid & Surface Modeling Essentials",
+            "description": "Extrude, revolve, sweep, loft, 3D Boolean operations (union, subtract, intersect), UCS coordinate alignment, and isometric 3D machine part rendering."
+          },
+          {
+            "name": "Module 3: Standard Machine Elements & Content Libraries",
+            "description": "Automated generator wizards for shafts, gears, chain/belt drives, springs, bearings, and standard fastener libraries (bolts, nuts, washers)."
+          },
+          {
+            "name": "Module 4: GD&T Standards, Assembly Detailing & Automated BOM",
+            "description": "ASME Y14.5 Geometric Dimensioning and Tolerancing (datum frames, runout, positional limits), balloon callouts, and automated parts list generation."
+          }
+        ],
+        "outcomes": [
+          "Draft fabrication-ready 2D mechanical manufacturing and assembly blueprints.",
+          "Model 3D isometric solid components, machine parts, and mechanisms.",
+          "Apply ASME Y14.5 GD&T geometric tolerance frames with zero ambiguity.",
+          "Automatically extract Bill of Materials (BOM) and parts lists for cost estimation.",
+          "Qualify for Mechanical CAD Draftsman, 3D CAD Modeler, and Junior Design Engineer roles."
+        ],
+        "sort_order": 1
+      },
+      {
+        "slug": "solidworks",
+        "legacy_slug": "solidworks",
+        "card_title": "SOLIDWORKS",
+        "title": "SOLIDWORKS 3D CAD",
+        "duration": "80 Hours",
+        "image": "https://ckonnect.in/solidworks/wp-content/uploads/2021/12/SOLIDWORKS-3D-CAD.jpg",
+        "card_description": "Complete 3D parametric part design, sheet metal, surface modeling, weldments, advanced assembly mating, and static simulation.",
+        "key_topics": [
+          "Parametric 3D Modeling",
+          "Sheet Metal & Flats",
+          "Assembly Mates",
+          "Static Simulation"
+        ],
+        "short_description": "Complete 3D parametric part design, sheet metal, surface modeling & FEA static simulation.",
+        "full_description": "SOLIDWORKS is the premier parametric 3D CAD modeling software used across automotive, aerospace, and industrial machinery design. Master sketch relations, complex parametric features, sheet metal fabrication flattening, weldments, assembly kinematics, and structural stress validation.",
+        "modules": [
+          {
+            "name": "Module 1: Parametric Sketching & Solid Feature Modeling",
+            "description": "Geometric constraints, smart dimensions, extrude, revolve, sweep, loft, ribs, and draft angles."
+          },
+          {
+            "name": "Module 2: Advanced Part Design & Freeform Surfacing",
+            "description": "Surface lofts, boundary surfaces, knit surfaces, thickening, and complex organic shapes."
+          },
+          {
+            "name": "Module 3: Sheet Metal & Structural Weldments",
+            "description": "Base flanges, edge bends, flat pattern developments, structural steel member profiles, and corner gussets."
+          },
+          {
+            "name": "Module 4: Complex Assemblies & FEA Simulation",
+            "description": "Standard, mechanical (gear, cam, screw) mates, interference detection, exploded animations, and static stress FEA."
+          }
+        ],
+        "outcomes": [
+          "Design production-grade 3D mechanical components and industrial machines.",
+          "Extract accurate flat patterns for CNC laser cutting and press brake operations.",
+          "Perform interference checking and kinematic motion simulation on assemblies.",
+          "Qualify for 3D Modeling Engineer & Mechanical Product Design Specialist roles."
+        ],
+        "sort_order": 2
+      },
+      {
+        "slug": "revit-mep",
+        "legacy_slug": "revit-mep",
+        "card_title": "Revit MEP",
+        "title": "Revit MEP (BIM)",
+        "duration": "70 Hours",
+        "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Building Information Modeling (BIM) specialized for HVAC ducting, plumbing networks, and electrical tray routing.",
+        "key_topics": [
+          "HVAC Duct Routing",
+          "Hydronic Plumbing",
+          "Cable Tray Layout",
+          "Clash Coordination"
+        ],
+        "short_description": "Building Information Modeling (BIM) for HVAC ducting, plumbing networks & electrical cable trays.",
+        "full_description": "Revit MEP provides Building Information Modeling tools for mechanical, electrical, and plumbing building services. This course covers ductwork routing, airflow calculation, hydronic piping, sanitary drainage systems, electrical cable trays, and multi-disciplinary clash coordination.",
+        "modules": [
+          {
+            "name": "Module 1: BIM Principles & Mechanical HVAC Systems",
+            "description": "Air terminals, AHU placement, supply/return duct routing, sizing, and friction loss calculations."
+          },
+          {
+            "name": "Module 2: Hydronic Piping & Plumbing Networks",
+            "description": "Sanitary drainage slopes, domestic cold/hot water piping, pumps, and fixture unit calculations."
+          },
+          {
+            "name": "Module 3: Electrical Systems & Cable Trays",
+            "description": "Lighting fixtures, panel boards, electrical circuits, and power cable tray routing."
+          },
+          {
+            "name": "Module 4: Clash Coordination & Shop Drawings",
+            "description": "Navisworks multi-trade clash detection, bill of quantities (BOQ), and construction shop drawings."
+          }
+        ],
+        "outcomes": [
+          "Model coordinated HVAC, Plumbing, and Electrical BIM building systems.",
+          "Calculate airflow requirements and pipe diameter sizing.",
+          "Extract BOQ schedules for building services contractors.",
+          "Work as a BIM MEP Modeler and HVAC Project Coordinator."
+        ],
+        "sort_order": 3
+      }
+    ]
+  },
+  {
+    "slug": "electrical-cad",
+    "legacy_key": "electrical",
+    "name": "Electrical CAD & Automation",
+    "card_description": "AutoCAD Electrical, Electrical System Design, Revit MEP Electrical, Solar PV & Wind Power System Design.",
+    "card_image": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=800&q=80",
+    "card_badge": "5 Courses",
+    "card_badge_icon": "fa-bolt",
+    "card_button_text": "View All Electrical Courses",
+    "menu_label": "Electrical CAD",
+    "menu_icon": "fa-bolt",
+    "home_label": "Electrical",
+    "home_description": "AutoCAD Electrical, Electrical System Design, Revit MEP Electrical, Solar PV & Wind Power System Design.",
+    "home_image": "",
+    "show_on_home": 0,
+    "page_title": "Electrical CAD & Automation",
+    "page_subtitle": "AutoCAD Electrical, System Design, Renewable Energy & BIM Programs",
+    "sort_order": 2,
+    "courses": [
+      {
+        "slug": "autocad-electrical",
+        "legacy_slug": "autocad-electrical",
+        "card_title": "AutoCAD Electrical",
+        "title": "AutoCAD Electrical",
+        "duration": "50 Hours",
+        "image": "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Design electrical control schematics, ladder logic diagrams, control panel layout footprints, and automated PLC wiring connections.",
+        "key_topics": [
+          "Ladder Schematics",
+          "Panel Layouts",
+          "PLC I/O Modules",
+          "Wire Run Reports"
+        ],
+        "short_description": "Electrical control schematics, ladder diagrams, panel layout footprints & automated PLC wiring.",
+        "full_description": "AutoCAD Electrical is purpose-built to accelerate the creation of electrical control systems. Master electrical schematic wiring, ladder rungs, motor control circuits, push-button stations, PLC I/O module addressing, terminal block generation, and panel layout footprints.",
+        "modules": [
+          {
+            "name": "Module 1: Electrical Schematic Design & Wires",
+            "description": "Wires, signal arrows, ladder diagrams, circuit breakers, relays, and contactor symbol insertion."
+          },
+          {
+            "name": "Module 2: PLC I/O Modules & Hardware Addressing",
+            "description": "Parametric PLC modules, fixed I/O cards, terminal connections, and automated point addressing."
+          },
+          {
+            "name": "Module 3: Panel Layout & Enclosure Design",
+            "description": "Footprint insertion, DIN rail mounting, wire duct sizing, nameplates, and panel hardware arrangement."
+          },
+          {
+            "name": "Module 4: Automated Wire Lists & Reports",
+            "description": "Bill of materials (BOM), from/to wire lists, terminal plan reports, and multi-sheet project management."
+          }
+        ],
+        "outcomes": [
+          "Design standard electrical control schematics and industrial panel layouts.",
+          "Wire PLC inputs/outputs and automation control systems accurately.",
+          "Generate automated wire run reports and component BOMs.",
+          "Work as an Electrical CAD Engineer or Control Panel Draftsman."
+        ],
+        "sort_order": 1
+      },
+      {
+        "slug": "electrical-system-design",
+        "legacy_slug": "electrical-system-design",
+        "card_title": "Electrical System Design",
+        "title": "Electrical System Design",
+        "duration": "60 Hours",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVt44t8JrCqyKy2W7yq-fHlfmXFXnSfbnPdabh86heznBDxCBMn1Z50J0&s=10",
+        "card_description": "Industrial power distribution, cable sizing calculations, transformer load scheduling, switchgear design, and earthing layout protection.",
+        "key_topics": [
+          "Power Distribution",
+          "Cable & Breaker Sizing",
+          "Load Schedules",
+          "Earthing & Protection"
+        ],
+        "short_description": "Industrial power distribution, cable sizing, substation layouts, transformer calculations & protection schemes.",
+        "full_description": "Electrical System Design focuses on large-scale commercial and industrial electrical infrastructure engineering. Learn how to calculate electrical maximum demand, design transformer configurations, size cables according to voltage drop rules, implement protective switchgear, and build fault-tolerant grounding systems.",
+        "modules": [
+          {
+            "name": "Module 1: Load Estimation & Power Demand",
+            "description": "Connected load calculation, diversity factors, maximum demand estimation, and transformer sizing rules."
+          },
+          {
+            "name": "Module 2: Cable Sizing & Voltage Drop Calculations",
+            "description": "Current carrying capacities, short-circuit derating factors, voltage drop limits per IS/IEC standards."
+          },
+          {
+            "name": "Module 3: Switchgear, Protection & Single Line Diagrams (SLD)",
+            "description": "MCB, MCCB, ACB, VCB ratings selection, fault level calculation, busbar sizing, and main LT panel design."
+          },
+          {
+            "name": "Module 4: Earthing & Lightning Protection Systems",
+            "description": "Pipe and plate earthing resistance calculations, step and touch potential safety, and lightning conductor coverage."
+          }
+        ],
+        "outcomes": [
+          "Prepare comprehensive industrial and commercial electrical single-line diagrams (SLDs).",
+          "Perform exact engineering calculations for transformers, diesel generators, and main LT panels.",
+          "Design compliant earthing pits and lightning arrester installations.",
+          "Qualify as an Electrical Design Engineer or Building Services Consultant."
+        ],
+        "sort_order": 2
+      },
+      {
+        "slug": "revit-mep-electrical",
+        "legacy_slug": "revit-mep-electrical",
+        "card_title": "Revit MEP (Electrical BIM)",
+        "title": "Revit MEP (Electrical BIM)",
+        "duration": "60 Hours",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSevhKM3W8fUraJfR-n6upRRH5HzoGrDl764H4WRZVtXg&s=10",
+        "card_description": "3D BIM modeling for interior/exterior lighting fixtures, power outlets, electrical panelboards, and cable tray containment routes.",
+        "key_topics": [
+          "Lighting Fixtures",
+          "Panel Schedules",
+          "Cable Tray Routing",
+          "Clash Detection"
+        ],
+        "short_description": "3D Building Information Modeling (BIM) for lighting layouts, power distributions & cable tray networks.",
+        "full_description": "Revit MEP Electrical enables engineers to design, document, and coordinate high-efficiency building electrical systems in 3D. Master parametric luminaire placement, lux level calculations, power receptacle circuits, panel board scheduling, conduit/cable tray routing, and multi-trade clash resolution.",
+        "modules": [
+          {
+            "name": "Module 1: Electrical Settings & Luminaire Layouts",
+            "description": "Voltage definitions, distribution systems, lighting fixtures, switches, and interior lux level calculations."
+          },
+          {
+            "name": "Module 2: Power Circuits & Panel Scheduling",
+            "description": "Receptacle circuits, wiring home runs, assigning loads to electrical panels, and balanced three-phase schedules."
+          },
+          {
+            "name": "Module 3: Cable Tray & Conduit Containment Routing",
+            "description": "Ladder and perforated cable trays, fittings, conduit bends, elevation coordination, and rack supports."
+          },
+          {
+            "name": "Module 4: Clash Detection & Construction Documentation",
+            "description": "Coordination with HVAC and structural elements, quantity take-offs (BOQ), and electrical shop drawing extraction."
+          }
+        ],
+        "outcomes": [
+          "Create coordinated 3D BIM models for modern building electrical services.",
+          "Generate automated, balanced panel board schedules with connected load data.",
+          "Prevent costly on-site installation clashes between cable trays and plumbing/duct networks.",
+          "Work as a BIM Electrical Modeler, MEP Coordinator, or Electrical Draftsman."
+        ],
+        "sort_order": 3
+      },
+      {
+        "slug": "solar-power-design",
+        "legacy_slug": "solar-power-design",
+        "card_title": "Solar Power System Design",
+        "title": "Solar Power System Design",
+        "duration": "45 Hours",
+        "image": "https://lsp.global/wp-content/uploads/2026/03/Solar-Farms3.webp",
+        "card_description": "On-grid and off-grid rooftop solar PV sizing, inverter selection, shadow analysis, string design, and SLD generation.",
+        "key_topics": [
+          "PV Array Sizing",
+          "Inverter Selection",
+          "Single Line Diagram (SLD)",
+          "Shadow & Yield Analysis"
+        ],
+        "short_description": "On-grid and off-grid rooftop solar PV engineering, inverter sizing, shadow analysis & SLD creation.",
+        "full_description": "Learn clean energy engineering from scratch. This practical course covers solar photovoltaic (PV) array calculations, mono/polycrystalline panel selection, string inverter sizing, battery storage calculation for off-grid systems, cable loss analysis, and generating municipal net-metering project blueprints.",
+        "modules": [
+          {
+            "name": "Module 1: Solar PV Principles & Site Survey",
+            "description": "Solar irradiation data, sun path charts, tilt angle calculation, orientation, and rooftop structural assessment."
+          },
+          {
+            "name": "Module 2: Grid-Tied & Off-Grid System Sizing",
+            "description": "PV module series/parallel string sizing, MPPT inverter match calculation, and battery bank sizing."
+          },
+          {
+            "name": "Module 3: Electrical Balance of System (BOS)",
+            "description": "DC/AC cable sizing, solar combiner boxes (AJB/MJB), surge protection devices (SPD), and bidirectional net-meters."
+          },
+          {
+            "name": "Module 4: SLD Creation, Shadow Analysis & Plant Layout",
+            "description": "AutoCAD solar layouts, inter-row pitch calculations to prevent self-shading, single line schematics, and generation yield reports."
+          }
+        ],
+        "outcomes": [
+          "Design residential and commercial rooftop solar PV systems independently.",
+          "Prepare complete electrical single-line diagrams (SLD) for CEIG and DISCOM approvals.",
+          "Optimize string configurations and minimize shadow losses.",
+          "Work as a Solar Design Engineer, PV System Estimator, or Renewable Project Associate."
+        ],
+        "sort_order": 4
+      },
+      {
+        "slug": "wind-power-design",
+        "legacy_slug": "wind-power-design",
+        "card_title": "Wind Power System Design",
+        "title": "Wind Power System Design",
+        "duration": "45 Hours",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVt44t8JrCqyKy2W7yq-fHlfmXFXnSfbnPdabh86heznBDxCBMn1Z50J0&s=10",
+        "card_description": "Wind turbine generation principles, grid synchronization, aerodynamic site layouts, substation power evacuation, and SCADA monitoring.",
+        "key_topics": [
+          "Turbine Sizing",
+          "Substation Interconnection",
+          "Grid Synchronization",
+          "SCADA Monitoring"
+        ],
+        "short_description": "Wind turbine power generation, electrical substation evacuation, grid synchronization & SCADA systems.",
+        "full_description": "Wind Power System Design introduces students to megawatt-scale renewable generation and grid transmission. Master turbine generator types (DFIG & PMSG), aerodynamic wake loss layouts, internal wind farm medium-voltage (MV) collection networks, step-up substation transformers, and grid code compliance.",
+        "modules": [
+          {
+            "name": "Module 1: Wind Resource & Turbine Mechanics",
+            "description": "Weibull wind distribution, Betz limit, nacelle internal components, Doubly Fed Induction Generators (DFIG), and power curves."
+          },
+          {
+            "name": "Module 2: Electrical Farm Layout & Wake Loss Reduction",
+            "description": "Turbine micro-siting, inter-turbine spacing, underground 33kV medium voltage collector cable network sizing."
+          },
+          {
+            "name": "Module 3: Substation Interconnection & Grid Sync",
+            "description": "Step-up power transformers, reactive power compensation (STATCOM/Capacitor banks), and high-voltage grid synchronization."
+          },
+          {
+            "name": "Module 4: SCADA, Control Systems & Protection Schemes",
+            "description": "Pitch and yaw electrical actuator controls, islanding prevention, SCADA data logging, and substation protection schemes."
+          }
+        ],
+        "outcomes": [
+          "Understand utility-scale wind turbine electrical generating equipment and layouts.",
+          "Design medium-voltage underground collector routes for wind parks.",
+          "Specify substation interconnection switchgear and grid protection schemes.",
+          "Qualify for Wind Energy Project Associate, Substation Electrical Trainee, and Grid Engineer roles."
+        ],
+        "sort_order": 5
+      }
+    ]
+  },
+  {
+    "slug": "civil-architecture",
+    "legacy_key": "aec",
+    "name": "Civil & Architecture",
+    "card_description": "AutoCAD Civil, Revit Architecture, STAAD Pro, 3Ds Max, 5D BIM, Navisworks, SketchUp & V-Ray.",
+    "card_image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=700&q=80",
+    "card_badge": "8 Courses",
+    "card_badge_icon": "",
+    "card_button_text": "View All AEC Courses",
+    "menu_label": "Civil & Architecture",
+    "menu_icon": "fa-building",
+    "home_label": "AEC",
+    "home_description": "AutoCAD Civil/Electrical, 3Ds Max, STAAD Pro, 5D BIM, Navisworks, Revit Architecture, SketchUp, V-Ray.",
+    "home_image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80",
+    "show_on_home": 1,
+    "page_title": "Architecture, Engineering & Construction (AEC)",
+    "page_subtitle": "Civil Planning, Structural Analysis & 5D BIM Programs",
+    "sort_order": 3,
+    "courses": [
+      {
+        "slug": "autocad-civil",
+        "legacy_slug": "autocad-civil",
+        "card_title": "AutoCAD Civil",
+        "title": "AutoCAD Civil (Architecture)",
+        "duration": "60 Hours",
+        "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Comprehensive 2D drafting for residential/commercial architectural floor plans, sections, elevation, and approval blueprint drawings.",
+        "key_topics": [
+          "Floor Plan Drafting",
+          "Elevation & Sections",
+          "Staircase Details",
+          "Approval Drawings"
+        ],
+        "short_description": "Residential & commercial floor plan drafting, elevations, cross sections & municipal approval drawings.",
+        "full_description": "AutoCAD Civil is the fundamental foundation for civil engineering and architectural drafting. Learn architectural space planning, vastu-compliant residential layouts, column-beam grid positioning, staircase detailing, cross-sectional views, and municipal DTCP/CMDA drawing submissions.",
+        "modules": [
+          {
+            "name": "Module 1: Architectural Space Planning & Units Setup",
+            "description": "Setting architectural units, layer conventions, wall thickness standards, doors, and window blocks."
+          },
+          {
+            "name": "Module 2: 2D Floor Plans & Structural Grid Layouts",
+            "description": "Column positioning, brickwork detailing, lintel placements, and room dimension annotations."
+          },
+          {
+            "name": "Module 3: Cross Sections & Front Elevations",
+            "description": "Staircase headroom detailing, foundation trenches, plinth levels, and parapet wall projections."
+          },
+          {
+            "name": "Module 4: Municipal Approval Drawings & Plotting",
+            "description": "Service plans, septic tank details, rain-water harvesting drawings, and title block layout prints."
+          }
+        ],
+        "outcomes": [
+          "Draft complete architectural working drawing sets for construction.",
+          "Prepare municipal approval sheets according to local building bylaws.",
+          "Master site plans, structural layouts, and cross-sectional details.",
+          "Qualify as an Architectural Draftsman or Civil Planning Assistant."
+        ],
+        "sort_order": 1
+      },
+      {
+        "slug": "revit-architecture",
+        "legacy_slug": "revit-architecture",
+        "card_title": "Revit Architecture",
+        "title": "Revit Architecture (BIM)",
+        "duration": "80 Hours",
+        "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Full architectural BIM modeling, parametric custom family creation, floor/roof systems, and construction documentation.",
+        "key_topics": [
+          "Walls & Curtain Systems",
+          "Parametric Families",
+          "Walkthrough Schedules",
+          "Sheet Extraction"
+        ],
+        "short_description": "3D BIM architectural modeling, parametric family creation, floor/roof systems & documentation.",
+        "full_description": "Revit Architecture transforms 2D planning into intelligent 3D Building Information Modeling (BIM). Master multi-layered compound walls, curtain glass systems, custom doors/windows parametric family creation, site topography modeling, daylight rendering, and automated sheet extraction.",
+        "modules": [
+          {
+            "name": "Module 1: 3D Architectural Elements Modeling",
+            "description": "Levels, grids, compound walls, doors, windows, multi-level floors, ceilings, and complex roof structures."
+          },
+          {
+            "name": "Module 2: Custom Parametric Family Creation",
+            "description": "Designing intelligent 3D furniture, structural columns, balusters, and parametric window families."
+          },
+          {
+            "name": "Module 3: Topography, Site & Architectural Walkthroughs",
+            "description": "Contour modeling, building pads, solar path analysis, camera walkthroughs, and realistic materials."
+          },
+          {
+            "name": "Module 4: Quantity Takeoff & Construction Sheets",
+            "description": "Automated door/window schedules, material takeoff (BOQ), and construction document generation."
+          }
+        ],
+        "outcomes": [
+          "Build complete coordinated 3D BIM architectural building models.",
+          "Extract automated quantity takeoffs and estimation schedules instantly.",
+          "Produce architectural walkthrough animations and high-resolution visuals.",
+          "Qualify for BIM Architect, BIM Modeler, and Project Designer positions."
+        ],
+        "sort_order": 2
+      },
+      {
+        "slug": "staad-pro",
+        "legacy_slug": "staad-pro",
+        "card_title": "STAAD Pro",
+        "title": "STAAD Pro Structural Analysis",
+        "duration": "60 Hours",
+        "image": "https://blog.novatr.com/hubfs/STAAD.Pro%20for%20civil%20engineers.jpg",
+        "card_description": "Structural analysis and design of concrete & steel structures conforming to IS 456 & IS 800 standards.",
+        "key_topics": [
+          "Structural Modeling",
+          "Seismic & Wind Loads",
+          "RC Frame Design",
+          "Truss Validation"
+        ],
+        "short_description": "Structural analysis and design of concrete & steel frames conforming to IS 456 & IS 800 codes.",
+        "full_description": "STAAD Pro is the global benchmark for structural analysis and design of buildings, bridges, and industrial structures. Master physical/analytical frame modeling, load combinations, seismic analysis (IS 1893), wind loads (IS 875), reinforced concrete beam/column rebar design, and steel truss validation.",
+        "modules": [
+          {
+            "name": "Module 1: Structural Geometry & Section Properties",
+            "description": "Node coordinates, beam generation, plate meshing, material specifications, and support boundary conditions."
+          },
+          {
+            "name": "Module 2: Loading Analysis & Indian Standard Codes",
+            "description": "Dead loads, imposed live loads, floor loads, wind pressure (IS 875), and seismic response spectrum (IS 1893)."
+          },
+          {
+            "name": "Module 3: Reinforced Concrete Design (IS 456)",
+            "description": "Bending moment and shear force envelopes, longitudinal/shear reinforcement detailing for beams and columns."
+          },
+          {
+            "name": "Module 4: Steel Structure & Foundation Design",
+            "description": "Steel member checks (IS 800), slenderness limits, truss optimization, and isolated/combined footing design."
+          }
+        ],
+        "outcomes": [
+          "Analyze high-rise multi-story RC frames under gravity and earthquake loads.",
+          "Design reinforced concrete members per Indian Standard codes.",
+          "Validate steel industrial sheds, warehouse trusses, and purlins.",
+          "Work as a Junior Structural Engineer or Design Consultant."
+        ],
+        "sort_order": 3
+      },
+      {
+        "slug": "3ds-max",
+        "legacy_slug": "3ds-max",
+        "card_title": "3Ds Max (Max for Engineers)",
+        "title": "3Ds Max (Max for Engineers)",
+        "duration": "70 Hours",
+        "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80",
+        "card_description": "High-end 3D architectural visualization, interior/exterior staging, physical texturing, and camera walkthrough animations.",
+        "key_topics": [
+          "Polygon Modeling",
+          "Daylight Lighting",
+          "Material Mapping",
+          "Camera Walkthrough"
+        ],
+        "short_description": "High-end 3D architectural visualization, interior/exterior staging & walkthrough animations.",
+        "full_description": "Autodesk 3Ds Max is the industry standard for photorealistic 3D architectural visual effects. Master polygon modeling for interior and exterior architectural spaces, photometric daylighting, realistic material textures, camera staging, and cinematic walkthrough animation exports.",
+        "modules": [
+          {
+            "name": "Module 1: 3D Architectural Space & Poly Modeling",
+            "description": "Importing CAD floor plans, polygon modeling, spline extrusion, wall chamfers, and modern ceiling designs."
+          },
+          {
+            "name": "Module 2: Interior Decor, Furniture & Asset Staging",
+            "description": "Modeling modern furniture, modular kitchens, drapery, lighting fixtures, and decorative assets."
+          },
+          {
+            "name": "Module 3: Photometric Lighting & Environment",
+            "description": "Sun & sky systems, photometric interior spot lights, HDRI environment mapping, and exposure control."
+          },
+          {
+            "name": "Module 4: Cinematic Camera Animations & Rendering",
+            "description": "Walkthrough camera paths, keyframe transitions, depth of field, and Ultra-HD rendering output."
+          }
+        ],
+        "outcomes": [
+          "Create photorealistic 3D exterior building elevations and interior views.",
+          "Design architectural walkthrough video presentations for clients.",
+          "Master material texturing, bump maps, and realistic interior lighting.",
+          "Work as a 3D Visualizer or Architectural Rendering Artist."
+        ],
+        "sort_order": 4
+      },
+      {
+        "slug": "5d-bim",
+        "legacy_slug": "5d-bim",
+        "card_title": "5D BIM",
+        "title": "5D BIM Lifecycle Management",
+        "duration": "60 Hours",
+        "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Integrate 3D design models with 4D scheduling timelines and 5D cost budgeting for complete project lifecycle management.",
+        "key_topics": [
+          "BIM Dimensions (3D-5D)",
+          "Cost Integration",
+          "Quantity Take-Off",
+          "Lifecycle Planning"
+        ],
+        "short_description": "Integrate 3D design models with 4D scheduling timelines & 5D cost budgeting lifecycles.",
+        "full_description": "5D BIM connects 3D geometrical design with time (4D) and cost estimation (5D) across the entire construction lifecycle. Learn model federation, real-time quantity takeoffs (QTO), material rate analysis, cost tracking, and cash-flow forecasting for contractors and project owners.",
+        "modules": [
+          {
+            "name": "Module 1: BIM Dimensions (3D to 5D) Concepts",
+            "description": "Understanding Level of Development (LOD 100 to 500), BIM coordination roles, and federated model structures."
+          },
+          {
+            "name": "Module 2: Model-Based Quantity Takeoff (QTO)",
+            "description": "Automated extraction of concrete volumes, rebar tonnages, brickwork areas, and finishes from BIM models."
+          },
+          {
+            "name": "Module 3: 4D Schedule Integration",
+            "description": "Mapping WBS project tasks with 3D model elements for dynamic construction sequence simulations."
+          },
+          {
+            "name": "Module 4: 5D Cost Control & Budget Forecasting",
+            "description": "Linking cost databases, estimating earned value, tracking cash flows, and generating contractor pay applications."
+          }
+        ],
+        "outcomes": [
+          "Manage end-to-end multi-disciplinary 5D BIM construction workflows.",
+          "Extract automatic bill of quantities (BOQ) with zero manual errors.",
+          "Monitor construction timeline vs budget variances dynamically.",
+          "Work as a BIM Coordinator or Cost & Estimation Engineer."
+        ],
+        "sort_order": 5
+      },
+      {
+        "slug": "5d-bim-navisworks",
+        "legacy_slug": "5d-bim-navisworks",
+        "card_title": "5D BIM Using Navisworks",
+        "title": "5D BIM Using Navisworks",
+        "duration": "50 Hours",
+        "image": "https://images.unsplash.com/photo-1504384764586-bb4cdc1707b0?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Multi-disciplinary model federation, automated hard/soft clash detection, and 4D TimeLiner construction simulations.",
+        "key_topics": [
+          "Model Federation",
+          "Clash Reports",
+          "TimeLiner 4D",
+          "VR Review"
+        ],
+        "short_description": "Multi-disciplinary model federation, automated clash detection & 4D TimeLiner simulations.",
+        "full_description": "Autodesk Navisworks is the premier project review software for construction coordination. Master aggregating diverse CAD/BIM file formats (Revit, AutoCAD, IFC), automated hard and soft clash detection, TimeLiner 4D construction schedule linking, and interactive virtual reality reviews.",
+        "modules": [
+          {
+            "name": "Module 1: File Aggregation & Model Federation",
+            "description": "Appending multi-discipline NWD/NWC files from Architectural, Structural, and MEP engineering teams."
+          },
+          {
+            "name": "Module 2: Clash Detective & Coordination Matrix",
+            "description": "Configuring hard/soft clash rules, tolerance clearances, clash assignment, and generating audit reports."
+          },
+          {
+            "name": "Module 3: TimeLiner 4D Construction Simulation",
+            "description": "Connecting Primavera/MS Project schedules to 3D geometry to simulate step-by-step construction timelines."
+          },
+          {
+            "name": "Module 4: Quantification & Interactive Review",
+            "description": "Virtual avatar walkthroughs, redlining, viewpoint animations, and 3D takeoff quantification."
+          }
+        ],
+        "outcomes": [
+          "Resolve costly site interferences before actual construction begins.",
+          "Generate automated clash detection reports for project coordination meetings.",
+          "Produce 4D construction simulation videos for project bidding.",
+          "Work as a Navisworks Clash Coordinator and BIM Project Manager."
+        ],
+        "sort_order": 6
+      },
+      {
+        "slug": "sketchup",
+        "legacy_slug": "sketchup",
+        "card_title": "SketchUp",
+        "title": "Google SketchUp",
+        "duration": "45 Hours",
+        "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Fast conceptual 3D modeling for architects, interior designers, and landscape planners.",
+        "key_topics": [
+          "Push/Pull Modeling",
+          "Dynamic Components",
+          "LayOut Integration",
+          "Interior Layouts"
+        ],
+        "short_description": "Fast conceptual 3D modeling for architects, interior designers & landscape planners.",
+        "full_description": "SketchUp is celebrated worldwide for its intuitive, rapid 3D design capabilities. Learn push/pull solid geometry, dynamic components, 3D Warehouse asset integration, landscape contour design, section plane slicing, and LayOut documentation for client presentations.",
+        "modules": [
+          {
+            "name": "Module 1: Push/Pull Modeling & Drawing Tools",
+            "description": "Drafting 2D shapes, push-pull extrusion, offset, follow-me curves, groups, and solid component hierarchies."
+          },
+          {
+            "name": "Module 2: Dynamic 3D Components & Asset Library",
+            "description": "Utilizing Trimble 3D Warehouse, parametric cabinet doors, smart windows, and material textures."
+          },
+          {
+            "name": "Module 3: Topography, Terrain & Sandbox Tools",
+            "description": "Contour-to-mesh modeling, stamp tools, drape road paths, and landscape grading modeling."
+          },
+          {
+            "name": "Module 4: LayOut Integration & 2D Presentation",
+            "description": "Creating multi-page construction drawing books, dimensioning, perspective elevations, and PDF exports."
+          }
+        ],
+        "outcomes": [
+          "Model 3D architectural houses and interior spaces in record time.",
+          "Design custom modular furniture, kitchen cabinetry, and woodwork.",
+          "Prepare 2D architectural presentation sheets with SketchUp LayOut.",
+          "Qualify for Interior Designer Assistant & 3D Concept Artist roles."
+        ],
+        "sort_order": 7
+      },
+      {
+        "slug": "vray",
+        "legacy_slug": "v-ray",
+        "card_title": "V-Ray",
+        "title": "V-Ray Rendering Masterclass",
+        "duration": "40 Hours",
+        "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Industry-standard photorealistic rendering engine for SketchUp, Revit, and 3Ds Max deliverables.",
+        "key_topics": [
+          "PBR Materials",
+          "HDRI Dome Lighting",
+          "Frame Buffer Grading",
+          "Ultra-HD Render"
+        ],
+        "short_description": "Industry-standard photorealistic rendering engine for SketchUp, Revit & 3Ds Max.",
+        "full_description": "Chaos V-Ray is the world's most acclaimed rendering engine for architectural visualization. Master Physically Based Rendering (PBR) materials, HDRI environmental dome lighting, artificial light balances (IES profiles), render elements, and V-Ray Frame Buffer color grading.",
+        "modules": [
+          {
+            "name": "Module 1: PBR Physical Material Architecture",
+            "description": "Refraction, reflection glossiness, normal bump maps, subsurface scattering, glass, metals, and fabrics."
+          },
+          {
+            "name": "Module 2: Natural & Artificial Lighting Systems",
+            "description": "V-Ray Sun, HDRI environment sky domes, IES photometric fixtures, light mesh, and rectangular emissives."
+          },
+          {
+            "name": "Module 3: Camera Optics & Exposure Control",
+            "description": "Physical camera shutter speeds, f-numbers, ISO sensitivity, depth of field, and optical lens effects."
+          },
+          {
+            "name": "Module 4: Frame Buffer (VFB) Post-Processing",
+            "description": "Cryptomatte channels, denoiser passes, LUT color curves, bloom, glare, and 4K Ultra-HD image rendering."
+          }
+        ],
+        "outcomes": [
+          "Transform raw 3D models into award-winning photorealistic render images.",
+          "Master realistic daylight and nighttime interior/exterior lighting balances.",
+          "Perform color grading and post-production inside V-Ray Frame Buffer.",
+          "Work as a Professional Architectural Visualization & Lighting Artist."
+        ],
+        "sort_order": 8
+      }
+    ]
+  },
+  {
+    "slug": "generative-ai",
+    "legacy_key": "ai",
+    "name": "Generative AI Course",
+    "card_description": "Master 20+ AI tools: ChatGPT, Gemini, Copilot, Midjourney, Canva AI, Runway & Leonardo AI for productivity, creativity & automation.",
+    "card_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjKMmIUro6azGvmAJDotfohVhPldu7OtE1Y1AFlCuQ7sxbZCIKVsfZmoHw&s=10",
+    "card_badge": "20+ AI Tools",
+    "card_badge_icon": "fa-wand-magic-sparkles",
+    "card_button_text": "View AI Course Details",
+    "menu_label": "Generative AI (20+ Tools)",
+    "menu_icon": "fa-wand-magic-sparkles",
+    "home_label": "AI",
+    "home_description": "Master 20+ AI tools: ChatGPT, Gemini, Copilot, Midjourney, Canva AI, Runway & Leonardo AI for productivity, creativity & automation.",
+    "home_image": "",
+    "show_on_home": 1,
+    "page_title": "Generative AI & Productivity Tools",
+    "page_subtitle": "Master 20+ Industry-Standard AI Tools for Creativity, Engineering & Automation",
+    "sort_order": 4,
+    "courses": [
+      {
+        "slug": "generative-ai-mastery",
+        "legacy_slug": "generative-ai-mastery",
+        "card_title": "Generative AI Mastery (20+ Tools)",
+        "title": "Generative AI Course (20+ AI Tools)",
+        "duration": "45 Hours",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjKMmIUro6azGvmAJDotfohVhPldu7OtE1Y1AFlCuQ7sxbZCIKVsfZmoHw&s=10",
+        "card_description": "Comprehensive hands-on training on ChatGPT, Gemini, Copilot, Midjourney, Runway, Leonardo AI, Canva AI, and Notion AI for productivity and innovation.",
+        "key_topics": [
+          "ChatGPT & Prompt Engineering",
+          "Midjourney & Leonardo AI",
+          "Runway AI Video Gen",
+          "Copilot & Notion AI"
+        ],
+        "short_description": "Master 20+ Generative AI tools: Prompt engineering, AI image & video creation, coding assistants, and office workflow automation.",
+        "full_description": "This Generative AI course empowers students, working professionals, and designers to leverage next-gen artificial intelligence. Learn end-to-end prompt engineering, synthetic media creation, voice cloning, video automation, and research synthesis using ChatGPT, Google Gemini, Microsoft Copilot, Midjourney, Canva AI, Runway, Leonardo AI, Notion AI, and more.",
+        "modules": [
+          {
+            "name": "Module 1: Conversational AI & Advanced Prompt Engineering",
+            "description": "Mastering ChatGPT-4, Google Gemini Pro, and Microsoft Copilot. Persona prompts, Few-Shot prompting, data analysis, report generation, and formula building."
+          },
+          {
+            "name": "Module 2: AI Visual Generation & Graphic Design",
+            "description": "Midjourney, Leonardo AI, Canva AI, and Adobe Firefly. Aspect ratios, lighting modifiers, hyper-realistic rendering, and vector asset generation."
+          },
+          {
+            "name": "Module 3: AI Video, Animation & Audio Synthesis",
+            "description": "Runway Gen-2, Pika Labs, ElevenLabs voice cloning, and HeyGen avatars. Text-to-video, motion brush control, and automated presentation production."
+          },
+          {
+            "name": "Module 4: Workflow Productivity, Research & Office Automation",
+            "description": "Notion AI workspace management, Perplexity AI research workflows, automated meeting summaries, and browser AI copilot integrations."
+          }
+        ],
+        "outcomes": [
+          "Master prompt engineering techniques to get precise results from any LLM.",
+          "Produce high-quality marketing creatives, logos, and visual concept art using Midjourney & Leonardo AI.",
+          "Generate AI-powered promotional videos, reels, and voiceovers with Runway and ElevenLabs.",
+          "Automate documentation, spreadsheets, and office productivity using Copilot and Notion AI.",
+          "Gain hands-on proficiency across 20+ cutting-edge Generative AI applications."
+        ],
+        "sort_order": 1
+      }
+    ]
+  },
+  {
+    "slug": "project-management",
+    "legacy_key": "ppm",
+    "name": "Project Management",
+    "card_description": "Primavera with PPM & Microsoft Office with PPM for CPM scheduling, cost budgeting, and resource leveling.",
+    "card_image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80",
+    "card_badge": "2 Courses",
+    "card_badge_icon": "",
+    "card_button_text": "View All PPM Courses",
+    "menu_label": "Project Management",
+    "menu_icon": "fa-chart-gantt",
+    "home_label": "PPM",
+    "home_description": "Microsoft Office With PPM & Primavera with PPM for resource leveling, scheduling, and risk analysis.",
+    "home_image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80",
+    "show_on_home": 1,
+    "page_title": "Project Management (PPM)",
+    "page_subtitle": "Enterprise Planning, CPM Scheduling & Project Controls",
+    "sort_order": 5,
+    "courses": [
+      {
+        "slug": "primavera",
+        "legacy_slug": "primavera",
+        "card_title": "Primavera with PPM",
+        "title": "Primavera with PPM",
+        "duration": "60 Hours",
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Enterprise project portfolio management, Critical Path Method (CPM) scheduling, resource allocation, and baseline tracking.",
+        "key_topics": [
+          "Enterprise EPS Setup",
+          "CPM Logic Scheduling",
+          "Resource Budgeting",
+          "Earned Value Analysis"
+        ],
+        "short_description": "Enterprise Project Portfolio Management, CPM Scheduling, Resource Budgeting & Earned Value.",
+        "full_description": "Oracle Primavera P6 is the global industry benchmark for project planning, scheduling, and execution in construction, oil & gas, and infrastructure sectors. Learn Enterprise Project Structure (EPS), Work Breakdown Structure (WBS), CPM critical path scheduling, resource leveling, and Earned Value Management (EVM).",
+        "modules": [
+          {
+            "name": "Module 1: EPS, OBS & Project Setup",
+            "description": "Defining Enterprise Project Structure, Organizational Breakdown Structure, and Project Calendars."
+          },
+          {
+            "name": "Module 2: WBS & Critical Path Method (CPM)",
+            "description": "Creating work breakdown hierarchy, activity relationships (FS, SS, FF, SF), leads/lags, and float analysis."
+          },
+          {
+            "name": "Module 3: Resource Allocation & Cost Budgeting",
+            "description": "Assigning labor, non-labor, and material resources, cost curves, and resource leveling."
+          },
+          {
+            "name": "Module 4: Baseline Tracking & Earned Value (EVM)",
+            "description": "Target baselines, actual progress updating, schedule variance (SV), cost variance (CV), and executive reporting."
+          }
+        ],
+        "outcomes": [
+          "Create robust industrial project schedules from scratch.",
+          "Identify critical path activities to avoid project time overruns.",
+          "Perform Earned Value Analysis (EVM) for project cost control.",
+          "Qualify for Planning Engineer, Project Controller, and Scheduler roles."
+        ],
+        "sort_order": 1
+      },
+      {
+        "slug": "microsoft-ppm",
+        "legacy_slug": "ms-project",
+        "card_title": "Microsoft Office With PPM",
+        "title": "Microsoft Office with PPM",
+        "duration": "50 Hours",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Advanced Excel spreadsheet dashboards combined with Microsoft Project (MS Project) for planning and Gantt tracking.",
+        "key_topics": [
+          "Excel Dashboards",
+          "MS Project Schedules",
+          "Task Dependencies",
+          "Variance Tracking"
+        ],
+        "short_description": "Advanced Excel spreadsheet dashboards combined with Microsoft Project Gantt scheduling.",
+        "full_description": "Microsoft Project combined with Advanced Excel provides the complete toolset for corporate project controllers. Master task dependencies, Gantt chart milestone tracking, resource cost rates, project baseline comparisons, and dynamic interactive Excel KPI reporting dashboards.",
+        "modules": [
+          {
+            "name": "Module 1: Advanced Excel Project Analytics",
+            "description": "VLOOKUP/XLOOKUP, nested logical formulas, Pivot Tables, dynamic slicers, and KPI executive dashboards."
+          },
+          {
+            "name": "Module 2: MS Project Interface & Task Sequencing",
+            "description": "Setting project calendars, manual vs auto-scheduled tasks, WBS numbering, and dependency linking."
+          },
+          {
+            "name": "Module 3: Resource Sheets & Cost Assignment",
+            "description": "Work, material, and cost resources, standard/overtime rates, and resolving resource over-allocations."
+          },
+          {
+            "name": "Module 4: Project Tracking, Variance & Reporting",
+            "description": "Setting baselines, updating % work complete, tracking variance, and exporting Gantt chart visual reports."
+          }
+        ],
+        "outcomes": [
+          "Schedule commercial projects and visualize milestones using Gantt charts.",
+          "Track budget expenditures and schedule variances against baselines.",
+          "Build executive project reporting dashboards in Excel.",
+          "Qualify as a Project Management Executive or Operations Coordinator."
+        ],
+        "sort_order": 2
+      }
+    ]
+  },
+  {
+    "slug": "hybrid-3d-printing",
+    "legacy_key": "hybrid",
+    "name": "Hybrid & Advanced",
+    "card_description": "AutoCAD 3D, 3D Printing, Autodesk Inventor, GD&T Standards, Siemens NX CAM, and NX Nastran FEA.",
+    "card_image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=700&q=80",
+    "card_badge": "6 Courses",
+    "card_badge_icon": "",
+    "card_button_text": "View All Hybrid Courses",
+    "menu_label": "Hybrid & 3D Printing",
+    "menu_icon": "fa-cube",
+    "home_label": "Hybrid & 3D",
+    "home_description": "AutoCAD 3D, 3D Printing, Autodesk Inventor, GD&T, NX CAM, and NX Nastran FEA simulation modules.",
+    "home_image": "https://media.istockphoto.com/id/2251978043/photo/online-course-rating-and-accreditation-on-lms-dashboard.jpg?s=612x612&w=0&k=20&c=yMnG-Uu840Olg2GQenqMFSE7o2-JAySEWYsj6ZH71io=",
+    "show_on_home": 1,
+    "page_title": "Hybrid & Advanced Design",
+    "page_subtitle": "Digital Manufacturing, 3D Printing, GD&T & FEA",
+    "sort_order": 6,
+    "courses": [
+      {
+        "slug": "autocad-3d",
+        "legacy_slug": "autocad-3d",
+        "card_title": "AutoCAD 3D",
+        "title": "AutoCAD 3D Modeling",
+        "duration": "45 Hours",
+        "image": "https://marketing.caddcentre.com/uploads/thumbnails/1673243894_autocad3d.jpg",
+        "card_description": "Transform 2D engineering blueprints into detailed 3D solids, surface meshes, and visual presentation renderings.",
+        "key_topics": [
+          "3D Solid Modeling",
+          "Boolean Operations",
+          "UCS Alignment",
+          "Section Extraction"
+        ],
+        "short_description": "Transform 2D engineering blueprints into detailed 3D solids, surface meshes & visual renderings.",
+        "full_description": "AutoCAD 3D extends your 2D drafting skills into true volumetric 3D solid and surface modeling. Learn User Coordinate System (UCS) alignment, primitive solids, Boolean operations (union, subtract, intersect), solid sweep/loft features, materials texturing, and rendering presentation sheets.",
+        "modules": [
+          {
+            "name": "Module 1: 3D Workspaces & UCS Coordinate Manipulation",
+            "description": "3D Viewports, visual styles, dynamic UCS, 3D orbit, and 3D navigation tools."
+          },
+          {
+            "name": "Module 2: Solid Primitives & Boolean Operations",
+            "description": "Box, cylinder, cone, torus primitives, Boolean union, subtraction, and intersection modeling."
+          },
+          {
+            "name": "Module 3: Advanced Solid & Surface Features",
+            "description": "Extrude with taper, revolve, sweep along paths, loft across sections, fillet edges, and shell hollows."
+          },
+          {
+            "name": "Module 4: Material Mapping, Lighting & 3D Rendering",
+            "description": "Assigning realistic materials, shadow mapping, photometric lighting, and rendering 3D perspectives."
+          }
+        ],
+        "outcomes": [
+          "Convert 2D design layouts into detailed 3D engineering solid models.",
+          "Master 3D coordinate alignments for complex geometry.",
+          "Extract 2D orthogonal views directly from 3D models.",
+          "Work as a 3D CAD Modeler and Drafting Technician."
+        ],
+        "sort_order": 1
+      },
+      {
+        "slug": "3d-printing",
+        "legacy_slug": "3d-printing",
+        "card_title": "3D Printing",
+        "title": "3D Printing & Additive Manufacturing",
+        "duration": "40 Hours",
+        "image": "https://abctrainings.in/media/thumbnails/additive_manufacturing_and_3d_printing_course.jpg",
+        "card_description": "Additive manufacturing workflow from 3D CAD modeling to slicing software configuration (Cura) and printer calibration.",
+        "key_topics": [
+          "Additive DFAM",
+          "Cura Slicing Setup",
+          "G-Code Generation",
+          "FDM Print Execution"
+        ],
+        "short_description": "Additive manufacturing workflow from 3D CAD modeling to slicing configuration & FDM printing.",
+        "full_description": "Step into the future of digital manufacturing. This hands-on program guides you from 3D CAD part optimization (Design for Additive Manufacturing - DFAM), STL export, slicing parameter tuning (Ultimaker Cura), G-code calibration, and direct live 3D printing on physical machines.",
+        "modules": [
+          {
+            "name": "Module 1: Additive Manufacturing Fundamentals",
+            "description": "FDM, SLA, SLS technology overviews, thermoplastic filaments (PLA, ABS, PETG), and DFAM design rules."
+          },
+          {
+            "name": "Module 2: Slicing Software Setup (Ultimaker Cura)",
+            "description": "Layer height, infill density/patterns, support structures, bed adhesion, and print speed optimization."
+          },
+          {
+            "name": "Module 3: Machine Calibration & Hardware Setup",
+            "description": "Bed leveling, nozzle temperature PID tuning, extruder mechanics, and filament loading."
+          },
+          {
+            "name": "Module 4: Live Print Execution & Post-Processing",
+            "description": "Executing G-code prints, troubleshooting stringing/warping defects, and surface finishing."
+          }
+        ],
+        "outcomes": [
+          "Design 3D printable components with minimal support material.",
+          "Configure slicing software for optimal strength and surface quality.",
+          "Operate, troubleshoot, and calibrate industrial 3D printers.",
+          "Work as a Prototyping Engineer or Additive Manufacturing Technician."
+        ],
+        "sort_order": 2
+      },
+      {
+        "slug": "autodesk-inventor",
+        "legacy_slug": "inventor",
+        "card_title": "Autodesk Inventor",
+        "title": "Autodesk Inventor",
+        "duration": "60 Hours",
+        "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=700&q=80",
+        "card_description": "Digital mechanical prototyping, adaptive part modeling, sheet metal, and dynamic mechanism simulations.",
+        "key_topics": [
+          "Parametric Features",
+          "Sheet Metal Design",
+          "Dynamic Mechanism",
+          "Tube Routing"
+        ],
+        "short_description": "Digital mechanical prototyping, adaptive part modeling, sheet metal & dynamic simulation.",
+        "full_description": "Autodesk Inventor provides professional-grade 3D mechanical design, documentation, and product simulation tools. Master parametric modeling, adaptive parts, automated frame generators for structural chassis, sheet metal fabrication, dynamic mechanisms, and production drawing extraction.",
+        "modules": [
+          {
+            "name": "Module 1: Parametric Part Modeling & Adaptive Features",
+            "description": "2D sketch constraints, extrude, revolve, sweep, loft, coils, and adaptive geometry creation."
+          },
+          {
+            "name": "Module 2: Frame Generator & Structural Chassis",
+            "description": "Inserting standard structural steel cross-sections, miter joints, notch cuts, and welded frames."
+          },
+          {
+            "name": "Module 3: Sheet Metal Design & Flat Development",
+            "description": "Contour flanges, hem folds, corner reliefs, punch tools, and automatic flat pattern generation."
+          },
+          {
+            "name": "Module 4: Assembly Constraints & Stress Analysis",
+            "description": "Joint constraints, dynamic mechanism motion, contact sets, and preliminary finite element stress analysis."
+          }
+        ],
+        "outcomes": [
+          "Create complete 3D digital mechanical prototypes.",
+          "Design structural welded frames and chassis using automated tools.",
+          "Perform dynamic motion and static stress analysis on parts.",
+          "Qualify as an Inventor Design Engineer & Prototyping Specialist."
+        ],
+        "sort_order": 3
+      },
+      {
+        "slug": "gdt",
+        "legacy_slug": "gdt",
+        "card_title": "GD&T (Geometric Dimensioning & Tolerancing)",
+        "title": "GD&T (Geometric Dimensioning & Tolerancing)",
+        "duration": "35 Hours",
+        "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=80",
+        "card_description": "ASME Y14.5 standard geometric tolerances, datum reference frames, MMC/LMC modifiers, and inspection methodologies.",
+        "key_topics": [
+          "Datum Framework",
+          "Form/Orientation Tolerances",
+          "Position Modifiers",
+          "MMC & LMC Standards"
+        ],
+        "short_description": "ASME Y14.5 geometric tolerances, datum reference frames, MMC/LMC modifiers & inspection.",
+        "full_description": "Geometric Dimensioning and Tolerancing (GD&T) is the universal engineering drawing language based on ASME Y14.5 and ISO standards. Learn datum reference frames, the 14 geometric tolerance symbols (flatness, position, runout, profile), Maximum Material Condition (MMC), and quality inspection gauge design.",
+        "modules": [
+          {
+            "name": "Module 1: GD&T Fundamentals & Datum Framework",
+            "description": "Limitations of traditional plus/minus tolerancing, 3-2-1 datum reference frame, and feature control frames."
+          },
+          {
+            "name": "Module 2: Form & Orientation Tolerances",
+            "description": "Straightness, flatness, circularity, cylindricity, perpendicularity, parallelism, and angularity symbols."
+          },
+          {
+            "name": "Module 3: Location & Profile Tolerances",
+            "description": "True position calculation, concentricity, symmetry, profile of a line, and profile of a surface."
+          },
+          {
+            "name": "Module 4: Material Condition Modifiers & Inspection",
+            "description": "Maximum Material Condition (MMC), Least Material Condition (LMC), Regardless of Feature Size (RFS), and functional gauge design."
+          }
+        ],
+        "outcomes": [
+          "Interpret complex industrial engineering drawings and GD&T symbols with zero ambiguity.",
+          "Apply correct geometric tolerances to optimize manufacturing cost and part interchangeability.",
+          "Design functional inspection fixtures and quality check methods.",
+          "Work as a Quality Control Engineer, Tooling Designer, or Production Quality Inspector."
+        ],
+        "sort_order": 4
+      },
+      {
+        "slug": "nx-cam",
+        "legacy_slug": "nx-cam",
+        "card_title": "NX CAM",
+        "title": "Siemens NX CAM",
+        "duration": "60 Hours",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRWodW1TPs6WQacH3tabuZsg0zEZk8sRyGzw_jta6t2w&s=10",
+        "card_description": "Siemens NX Computer-Aided Manufacturing for CNC milling toolpaths, multi-axis turning, and G-code export.",
+        "key_topics": [
+          "Machining Setup",
+          "2.5D/3D Milling",
+          "Multi-Axis Operations",
+          "Post-Processing"
+        ],
+        "short_description": "Siemens NX Computer-Aided Manufacturing for CNC milling toolpaths, multi-axis turning & G-code.",
+        "full_description": "Siemens NX CAM delivers comprehensive numerical control (NC) programming capabilities. Master manufacturing coordinate system (MCS) setups, 2.5D planar milling, 3D surface cavity roughing/finishing, multi-axis contouring, turning operations, machine simulation, and post-processing into Fanuc/Siemens G-codes.",
+        "modules": [
+          {
+            "name": "Module 1: Manufacturing Environment & Workpiece Setup",
+            "description": "MCS coordinate setup, blank definition, tool library creation (end mills, ball nose, bull nose)."
+          },
+          {
+            "name": "Module 2: 2.5D Planar Milling & Drilling Operations",
+            "description": "Floor-wall milling, pocketing, hole making cycles (peck drilling, tapping, reaming), and boundary selection."
+          },
+          {
+            "name": "Module 3: 3D Surface Cavity Milling & Multi-Axis",
+            "description": "Cavity roughing, Z-level finishing, streamline contouring, rest machining, and 4th/5th axis index positioning."
+          },
+          {
+            "name": "Module 4: Machine Simulation & Post-Processing",
+            "description": "Collision verification, gouge checks, toolpath optimization, and exporting post-processed G-codes for CNC machines."
+          }
+        ],
+        "outcomes": [
+          "Generate optimized CNC milling and turning toolpaths from 3D CAD models.",
+          "Eliminate machine collisions using realistic 3D NC simulation.",
+          "Post-process G-codes compatible with industrial Fanuc and Siemens CNC controllers.",
+          "Qualify as a CNC Programmer, CAM Engineer, or Manufacturing Specialist."
+        ],
+        "sort_order": 5
+      },
+      {
+        "slug": "nx-nastran",
+        "legacy_slug": "nx-nastran",
+        "card_title": "NX Nastran",
+        "title": "Siemens NX Nastran (FEA)",
+        "duration": "60 Hours",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9ZAojEB5O7uX0ez2q1ZyI_eNB3-52mWWPnzWbo9_Xg5Zai5I40icj7TYB&s=10",
+        "card_description": "Finite Element Analysis (FEA) using Siemens NX Nastran for linear static structural, thermal, and modal vibration analysis.",
+        "key_topics": [
+          "FEA Meshing Rules",
+          "Boundary Conditions",
+          "Static Stress Analysis",
+          "Von-Mises Reports"
+        ],
+        "short_description": "Finite Element Analysis (FEA) for linear static structural, thermal & modal vibration analysis.",
+        "full_description": "Siemens NX Nastran is the premier Finite Element Analysis (FEA) solver used in automotive and aerospace industries. Learn geometry cleanup, advanced 1D/2D/3D meshing, structural boundary constraints, load simulations, linear static stress analysis, modal natural frequency calculation, and thermal conduction.",
+        "modules": [
+          {
+            "name": "Module 1: FEA Theory & Geometry Preparation",
+            "description": "Finite element concepts, mid-surface extraction, geometry defeaturing, and idealization for simulation."
+          },
+          {
+            "name": "Module 2: Meshing Strategies (1D, 2D Shell & 3D Solid)",
+            "description": "Beam elements, 2D quad/tria shell meshing, 3D tetrahedral/hexahedral meshing, and mesh quality audits."
+          },
+          {
+            "name": "Module 3: Boundary Constraints & Load Case Analysis",
+            "description": "Fixed/pinned constraints, pressure, force, torque, gravity loads, and linear static stress solver setup."
+          },
+          {
+            "name": "Module 4: Post-Processing & Dynamic Modal Analysis",
+            "description": "Von-Mises stress plots, displacement contours, safety factor calculations, and modal vibration natural frequencies."
+          }
+        ],
+        "outcomes": [
+          "Predict structural failures, high-stress concentrations, and deformations in components.",
+          "Perform mesh convergence studies and ensure accurate FEA simulation results.",
+          "Evaluate thermal and dynamic modal behavior of mechanical designs.",
+          "Work as an FEA Analyst, Simulation Engineer, or CAE Specialist."
+        ],
+        "sort_order": 6
+      }
+    ]
+  }
+]
