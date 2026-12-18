@@ -85,6 +85,25 @@ if (! function_exists('media')) {
     }
 }
 
+if (! function_exists('fa_icon')) {
+    /**
+     * Font Awesome 6 needs a style class (fa-solid / fa-regular / fa-brands).
+     * Accepts "fa-gear" or "fa-solid fa-gear" and always returns a class that renders.
+     */
+    function fa_icon(?string $icon, string $default = 'fa-solid fa-circle'): string
+    {
+        $icon = trim((string) $icon);
+        if ($icon === '') {
+            return $default;
+        }
+        if (! preg_match('/(^|\s)(fa-(solid|regular|brands|light|thin|duotone)|fas|far|fab|fal|fad)(\s|$)/', $icon)) {
+            $icon = 'fa-solid '.$icon;
+        }
+
+        return $icon;
+    }
+}
+
 if (! function_exists('digits')) {
     function digits(?string $value): string
     {

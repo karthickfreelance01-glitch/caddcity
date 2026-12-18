@@ -40,21 +40,23 @@ class EnquiryController extends Controller
 
         $this->notify($enquiry);
 
-        $whatsappUrl = setting('enquiry_to_whatsapp', '1') === '1' ? whatsapp_url($this->whatsappText($enquiry)) : null;
-        $message = setting('enquiry_success_message', 'Thank you! Our counselor will contact you shortly.');
+        $message = setting('enquiry_success_message', 'Your enquiry has been received successfully. Our counselor will contact you shortly.');
+
+        $popup = [
+            'name' => \Illuminate\Support\Str::of($enquiry->name)->trim()->explode(' ')->first(),
+            'reference' => $enquiry->reference,
+            'phone' => $enquiry->phone,
+        ];
 
         if ($request->expectsJson()) {
-            return response()->json(['ok' => true, 'message' => $message, 'whatsapp_url' => $whatsappUrl]);
+            return response()->json(['ok' => true, 'message' => $message] + $popup);
         }
 
-        if ($whatsappUrl) {
-            return redirect()->away($whatsappUrl);
-        }
-
-        return back()->with('success', $message);
+        return back()->with('success', $message)->with('enquiry_popup', $popup);
     }
 
-    protected function whatsappText(Enquiry $e): string
+    /** Plain-text summary used in the notification email. */
+    protected function summaryText(Enquiry $e): string
     {
         if ($e->type === 'contact') {
             return "*New Admission / Contact Enquiry*\n\n"
@@ -85,7 +87,7 @@ class EnquiryController extends Controller
         }
 
         try {
-            Mail::raw($this->whatsappText($e)."\n\nView: ".route('admin.enquiries.show', $e), function ($m) use ($to, $e) {
+            Mail::raw($this->summaryText($e)."\n\nView: ".route('admin.enquiries.show', $e), function ($m) use ($to, $e) {
                 $m->to($to)->subject('New '.ucfirst($e->type).' - '.$e->name);
             });
         } catch (\Throwable $ex) {

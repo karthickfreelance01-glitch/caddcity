@@ -82,7 +82,11 @@
     }
     if (e.target.matches('.icon-input')) {
       var prev = e.target.parentElement.querySelector('.icon-preview i');
-      if (prev) prev.className = e.target.value.trim() || 'fa-solid fa-icons';
+      if (prev) {
+        var v2 = e.target.value.trim();
+        if (v2 && !/(^|\s)(fa-(solid|regular|brands|light|thin|duotone)|fas|far|fab|fal|fad)(\s|$)/.test(v2)) v2 = 'fa-solid ' + v2;
+        prev.className = v2 || 'fa-solid fa-icons';
+      }
     }
     if (e.target.matches('[data-counter]')) updateCounter(e.target);
   });

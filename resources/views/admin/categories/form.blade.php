@@ -50,7 +50,7 @@
           </div>
           <div class="col-md-4">
             <label class="form-label small fw-semibold">Badge icon</label>
-            <input type="text" name="card_badge_icon" value="{{ old('card_badge_icon', $category->card_badge_icon) }}" class="form-control" placeholder="fa-bolt">
+            <input type="text" name="card_badge_icon" value="{{ old('card_badge_icon', $category->card_badge_icon) }}" class="form-control" placeholder="fa-solid fa-bolt">
           </div>
           <div class="col-md-4">
             <label class="form-label small fw-semibold">Button text</label>
@@ -126,7 +126,7 @@
           <div class="mb-3">
             <label class="form-label small fw-semibold">Navbar icon</label>
             <div class="input-group input-group-sm">
-              <span class="input-group-text icon-preview"><i class="{{ $category->menu_icon ?: 'fa-solid fa-icons' }}"></i></span>
+              <span class="input-group-text icon-preview"><i class="{{ fa_icon($category->menu_icon, 'fa-solid fa-icons') }}"></i></span>
               <input type="text" name="menu_icon" value="{{ old('menu_icon', $category->menu_icon) }}" class="form-control icon-input" placeholder="fa-solid fa-gear">
             </div>
           </div>

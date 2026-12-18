@@ -218,7 +218,7 @@ return [
             'badge' => 'Quick Message',
             'title' => 'Send Us a Message',
             'subtitle' => 'Submit your details below and our counselor will assist you directly.',
-            'button_text' => 'Submit Message via WhatsApp',
+            'button_text' => 'Submit Message',
         ],
         'info' => [
             'items' => [
@@ -245,7 +245,7 @@ return [
             'badge' => 'Direct Registration',
             'title' => 'Student Enquiry Form',
             'subtitle' => 'Fill in your requirements below to receive a direct counseling call & syllabus PDF.',
-            'button_text' => 'Submit Enquiry via WhatsApp',
+            'button_text' => 'Submit Enquiry',
             'note' => 'Your details are safe with us. Our counselor will respond promptly.',
             'qualifications' => "BE / B.Tech (Mechanical / Auto)\nBE / B.Tech (Civil / Arch)\nBE / B.Tech (CSE / IT / ECE / EEE)\nDiploma in Engineering\nArts & Science / MCA\nWorking Professional\nSchool Student / Other",
             'batches' => "Morning Batch (8:30 AM - 1:00 PM)\nEvening Batch (4:30 PM - 7:30 PM)\nWeekend Special Batch (Sat & Sun)\nFast-Track Training",
@@ -255,6 +255,15 @@ return [
                 ['icon' => 'fa-solid fa-comments-dollar', 'title' => 'Free Counseling & Demo', 'subtitle' => 'Direct syllabus discussion', 'text' => 'Visit our Kumbakonam campus directly for free demo classes, 1-on-1 career guidance, and live lab workstation reviews before enrolling.'],
                 ['icon' => 'fa-solid fa-certificate', 'title' => 'Recognized Certification', 'subtitle' => 'ISO verified credentials', 'text' => 'Receive industry-recognized course completion certificates with verifiable credentials and capstone project portfolios for corporate interviews.'],
             ],
+        ],
+        'popup' => [
+            'title' => 'Thank you, {name}!',
+            'steps_title' => 'What happens next',
+            'steps' => "Our counselor will call you on {phone} within 24 hours\nYou will receive the syllabus, batch timings & fee details\nVisit our Kumbakonam campus for a free demo class",
+            'primary_button' => 'Done',
+            'secondary_button' => 'Explore Courses',
+            'secondary_link' => '/courses',
+            'help_text' => 'Need urgent help? Call',
         ],
         'helpline' => [
             'title' => 'Direct Helpline',

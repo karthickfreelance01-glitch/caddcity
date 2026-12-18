@@ -18,7 +18,8 @@ class EnquiryController extends Controller
             ->when($request->filled('to'), fn ($q) => $q->whereDate('created_at', '<=', $request->to))
             ->when($request->filled('q'), function ($q) use ($request) {
                 $term = '%'.$request->q.'%';
-                $q->where(fn ($w) => $w->where('name', 'like', $term)->orWhere('phone', 'like', $term)
+                $id = (int) preg_replace('/\D/', '', (string) $request->q);
+                $q->where(fn ($w) => $w->where('name', 'like', $term)->when($id, fn ($x) => $x->orWhere('id', $id))->orWhere('phone', 'like', $term)
                     ->orWhere('course', 'like', $term)->orWhere('stream', 'like', $term));
             })
             ->latest();
@@ -62,10 +63,10 @@ class EnquiryController extends Controller
         return response()->streamDownload(function () use ($rows) {
             $out = fopen('php://output', 'w');
             fwrite($out, "\xEF\xBB\xBF"); // UTF-8 BOM so Excel shows Tamil/₹ correctly
-            fputcsv($out, ['ID', 'Date', 'Type', 'Name', 'Phone', 'Email', 'Qualification', 'Stream', 'Course', 'Batch', 'Message', 'Status', 'Note']);
+            fputcsv($out, ['Reference', 'Date', 'Type', 'Name', 'Phone', 'Email', 'Qualification', 'Stream', 'Course', 'Batch', 'Message', 'Status', 'Note']);
             foreach ($rows as $e) {
                 fputcsv($out, [
-                    $e->id, $e->created_at->format('d-m-Y H:i'), $e->type, $e->name, $e->phone, $e->email,
+                    $e->reference, $e->created_at->format('d-m-Y H:i'), $e->type, $e->name, $e->phone, $e->email,
                     $e->qualification, $e->stream, $e->course, $e->batch, $e->message,
                     Enquiry::STATUSES[$e->status] ?? $e->status, $e->admin_note,
                 ]);

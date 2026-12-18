@@ -292,6 +292,15 @@ return [
                         'text' => ['type' => 'textarea', 'label' => 'Text', 'rows' => 2],
                     ]],
                 ]],
+                'popup' => ['label' => 'Thank-you Popup (shown after Enquiry & Contact forms are submitted)', 'fields' => [
+                    'title' => ['type' => 'text', 'label' => 'Heading ({name} = student first name)', 'col' => 6],
+                    'steps_title' => ['type' => 'text', 'label' => 'Steps heading', 'col' => 6],
+                    'steps' => ['type' => 'lines', 'label' => 'What happens next (one per line, {phone} = student phone)', 'rows' => 3],
+                    'primary_button' => ['type' => 'text', 'label' => 'Close button text', 'col' => 4],
+                    'secondary_button' => ['type' => 'text', 'label' => 'Second button text', 'col' => 4],
+                    'secondary_link' => ['type' => 'url', 'label' => 'Second button link', 'col' => 4],
+                    'help_text' => ['type' => 'text', 'label' => 'Help line text (mobile number from Settings is added)'],
+                ]],
                 'helpline' => ['label' => 'Helpline Card (phones from Settings)', 'fields' => [
                     'title' => ['type' => 'text', 'label' => 'Title', 'col' => 6],
                     'subtitle' => ['type' => 'text', 'label' => 'Small text', 'col' => 6],
@@ -328,7 +337,6 @@ return [
         'whatsapp' => ['label' => 'WhatsApp & Enquiries', 'icon' => 'fa-brands fa-whatsapp', 'fields' => [
             'whatsapp_number' => ['type' => 'text', 'label' => 'WhatsApp number with country code (e.g. 919655005188)', 'col' => 6],
             'whatsapp_float_message' => ['type' => 'text', 'label' => 'Floating button message', 'col' => 6],
-            'enquiry_to_whatsapp' => ['type' => 'select', 'label' => 'After a form is submitted', 'col' => 6, 'options' => ['1' => 'Save and open WhatsApp', '0' => 'Save and show thank-you message only']],
             'enquiry_success_message' => ['type' => 'text', 'label' => 'Thank-you message', 'col' => 6],
             'enquiry_notify_email' => ['type' => 'text', 'label' => 'Email new enquiries to (optional, needs mail settings in .env)'],
         ]],

@@ -18,6 +18,12 @@ class Enquiry extends Model
         'closed' => 'Closed',
     ];
 
+    /** Reference shown to the student after submitting, e.g. CC-00042 */
+    public function getReferenceAttribute(): string
+    {
+        return 'CC-'.str_pad((string) $this->id, 5, '0', STR_PAD_LEFT);
+    }
+
     public function getStatusBadgeAttribute(): string
     {
         return [

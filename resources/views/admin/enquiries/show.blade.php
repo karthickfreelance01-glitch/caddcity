@@ -1,5 +1,5 @@
 @extends('admin.layouts.app')
-@section('title', 'Enquiry #'.$enquiry->id)
+@section('title', 'Enquiry '.$enquiry->reference)
 
 @section('content')
 <a href="{{ route('admin.enquiries.index') }}" class="btn btn-sm btn-light rounded-pill mb-3"><i class="fa-solid fa-arrow-left me-1"></i> All enquiries</a>

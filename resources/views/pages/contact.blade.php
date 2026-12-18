@@ -124,11 +124,7 @@
             <p class="text-muted small mb-0">{{ $form['subtitle'] ?? '' }}</p>
           </div>
 
-          @if(session('success'))
-            <div class="alert alert-success small py-2">{{ session('success') }}</div>
-          @endif
-
-          <form action="{{ route('enquiry.store') }}" method="POST" data-ajax-enquiry data-whatsapp="{{ setting('enquiry_to_whatsapp', '1') }}" novalidate>
+          <form action="{{ route('enquiry.store') }}" method="POST" data-ajax-enquiry novalidate>
             @csrf
             <input type="hidden" name="type" value="contact">
             <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">

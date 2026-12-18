@@ -86,11 +86,7 @@
             <p class="text-muted small mb-0">{{ $form['subtitle'] ?? '' }}</p>
           </div>
 
-          @if(session('success'))
-            <div class="alert alert-success small py-2">{{ session('success') }}</div>
-          @endif
-
-          <form id="enquiryForm" action="{{ route('enquiry.store') }}" method="POST" data-ajax-enquiry data-whatsapp="{{ setting('enquiry_to_whatsapp', '1') }}" novalidate>
+          <form id="enquiryForm" action="{{ route('enquiry.store') }}" method="POST" data-ajax-enquiry novalidate>
             @csrf
             <input type="hidden" name="type" value="enquiry">
             <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -151,7 +147,7 @@
             </div>
 
             <button type="submit" class="btn btn-brand-blue rounded-pill w-100 py-3 fw-bold shadow-sm">
-              <i class="fa-brands fa-whatsapp me-2 fs-5"></i> {{ $form['button_text'] ?? 'Submit Enquiry' }}
+              <i class="fa-solid fa-paper-plane me-2"></i> {{ $form['button_text'] ?? 'Submit Enquiry' }}
             </button>
 
             @if(!empty($form['note']))

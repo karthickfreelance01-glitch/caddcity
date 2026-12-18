@@ -22,7 +22,7 @@
             @foreach($menuCategories as $menuCat)
               <li>
                 <a class="dropdown-item" href="{{ route('courses.category', $menuCat) }}">
-                  <i class="{{ $menuCat->menu_icon ?: 'fa-solid fa-layer-group' }} me-2"></i>{{ $menuCat->menu_label ?: $menuCat->name }}
+                  <i class="{{ fa_icon($menuCat->menu_icon, 'fa-solid fa-layer-group') }} me-2"></i>{{ $menuCat->menu_label ?: $menuCat->name }}
                 </a>
               </li>
             @endforeach

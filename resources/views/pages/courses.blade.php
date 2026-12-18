@@ -79,7 +79,7 @@
           <div class="card-img-wrapper">
             <img src="{{ media($cat->card_image) }}" alt="{{ $cat->name }}" loading="lazy">
             <span class="position-absolute top-0 end-0 m-3 badge bg-dark bg-opacity-75 text-white fw-bold px-3 py-2 rounded-pill small">
-              @if($cat->card_badge_icon)<i class="fa-solid {{ $cat->card_badge_icon }} me-1 text-warning"></i>@endif {{ $cat->badge_text }}
+              @if($cat->card_badge_icon)<i class="{{ fa_icon($cat->card_badge_icon) }} me-1 text-warning"></i>@endif {{ $cat->badge_text }}
             </span>
           </div>
           <div class="p-4 pt-4 mt-2 d-flex flex-column flex-grow-1">

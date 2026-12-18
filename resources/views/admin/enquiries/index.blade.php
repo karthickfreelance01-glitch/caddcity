@@ -50,7 +50,7 @@
       <tbody>
         @forelse($enquiries as $e)
         <tr class="{{ $e->status === 'new' ? 'fw-semibold' : '' }}">
-          <td class="text-muted">{{ $e->id }}</td>
+          <td class="text-muted text-nowrap">{{ $e->reference }}</td>
           <td class="text-nowrap">{{ $e->created_at->format('d M Y') }}<br><small class="text-muted">{{ $e->created_at->format('h:i A') }}</small></td>
           <td>{{ $e->name }}</td>
           <td class="text-nowrap">

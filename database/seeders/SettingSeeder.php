@@ -29,8 +29,7 @@ class SettingSeeder extends Seeder
 
             'whatsapp_number' => '919655005188',
             'whatsapp_float_message' => 'Hello CADD CITY, I want to know details about your courses.',
-            'enquiry_to_whatsapp' => '1',
-            'enquiry_success_message' => 'Thank you! Your enquiry has been received. Our counselor will contact you shortly.',
+            'enquiry_success_message' => 'Your enquiry has been received successfully. Our counselor will contact you shortly.',
             'enquiry_notify_email' => '',
 
             'footer_about' => 'CADD CITY is a specialized technical training academy focused on delivering industry-oriented CAD, Civil, IT, and Project Management software education in Kumbakonam.',

@@ -29,7 +29,7 @@
 
     @case('icon')
       <div class="input-group input-group-sm">
-        <span class="input-group-text icon-preview" style="min-width: 40px;"><i class="{{ $value ?: 'fa-solid fa-icons' }}"></i></span>
+        <span class="input-group-text icon-preview" style="min-width: 40px;"><i class="{{ fa_icon($value, 'fa-solid fa-icons') }}"></i></span>
         <input type="text" name="{{ $name }}" id="{{ $fid }}" value="{{ $value }}" class="form-control icon-input" placeholder="fa-solid fa-star">
       </div>
       @break
